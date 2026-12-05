@@ -16,28 +16,28 @@ minimumReleaseAgeExclude:
 catalogMode: strict
 cleanupUnusedCatalogs: true
 catalog:
-  "@changesets/changelog-github": ^1.0.1
-  "@changesets/cli": ^3.0.3
+  "@changesets/changelog-github": ^2.0.1
+  "@changesets/cli": ^3.1.0
   "@eslint/js": ^10.0.1
   "@jsse/eslint-config": ^0.9.34
   "@jsse/tsconfig": ^0.6.1
-  "@turf/helpers": ^7.4.0
-  "@turf/meta": ^7.4.0
-  "@turf/random": ^7.4.0
-  "@turf/turf": ^7.4.0
+  "@turf/helpers": ^7.5.1
+  "@turf/meta": ^7.5.1
+  "@turf/random": ^7.5.1
+  "@turf/turf": ^7.5.1
   "@types/geojson": ^7946.0.16
-  "@types/node": ^24.19.1
-  "@vitest/coverage-v8": ^5.1.1
+  "@types/node": ^24.19.4
+  "@vitest/coverage-v8": ^5.1.2
   benchmark: ^2.1.4
-  dprint: ^0.65.0
+  dprint: ^0.66.1
   esbuild: ^0.28.2
   eslint: ^10.15.0
   eslint-plugin-perfectionist: ~5.14.0
-  prettier: ^3.10.1
+  prettier: ^3.10.2
   publint: ^0.3.25
-  syncpack: ^15.3.3
-  tsdown: ^0.23.7
+  syncpack: ^15.3.5
+  tsdown: ^0.23.8
   tsx: ^4.23.15
   typescript: ^6.0.3
-  vitest: ^5.1.1
+  vitest: ^5.1.2
   zx: ^8.8.5
