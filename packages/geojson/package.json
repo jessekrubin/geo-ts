@@ -43,15 +43,15 @@
   "devDependencies": {
     "@jsse/eslint-config": "catalog:",
     "@jsse/tsconfig": "^0.6.1",
-    "@turf/helpers": "^7.4.0",
-    "@turf/meta": "^7.4.0",
-    "@vitest/coverage-v8": "^5.1.1",
+    "@turf/helpers": "^7.5.1",
+    "@turf/meta": "^7.5.1",
+    "@vitest/coverage-v8": "^5.1.2",
     "eslint": "catalog:",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "publint": "^0.3.25",
     "tsdown": "catalog:",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
